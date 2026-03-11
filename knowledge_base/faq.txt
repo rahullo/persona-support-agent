@@ -1,0 +1,23 @@
+Q: How do I reset my password?
+A: To reset your password, go to Settings > Account > Security and click "Reset Password". You will receive a confirmation email with a link to create a new password. The link expires in 24 hours.
+
+Q: What are the supported payment methods?
+A: We accept Visa, MasterCard, American Express, PayPal, and bank transfers. Enterprise customers can also pay via invoice with NET-30 terms.
+
+Q: How do I contact support?
+A: You can reach our support team via email at support@example.com, through the in-app chat widget, or by calling 1-800-SUPPORT (Mon–Fri, 9 AM – 6 PM EST).
+
+Q: What is the uptime guarantee?
+A: We guarantee 99.9% uptime for all paid plans. Our status page at status.example.com provides real-time updates. If uptime falls below the guarantee, affected customers receive service credits.
+
+Q: How do I export my data?
+A: Navigate to Settings > Data Management > Export. You can export data in CSV, JSON, or PDF format. Enterprise plans also support automated scheduled exports via our API.
+
+Q: Can I use the platform on mobile?
+A: Yes. We offer native apps for iOS (14+) and Android (10+). The mobile app supports all core features including real-time notifications, dashboards, and team collaboration.
+
+Q: How do I enable two-factor authentication?
+A: Go to Settings > Security > Two-Factor Authentication. You can choose between SMS-based codes or an authenticator app (Google Authenticator, Authy). We strongly recommend enabling 2FA for all admin accounts.
+
+Q: What happens when my trial expires?
+A: When your 14-day trial expires, your account switches to the Free tier. Your data is preserved for 30 days. You can upgrade to a paid plan at any time to restore full access.

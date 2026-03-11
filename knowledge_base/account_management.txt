@@ -1,0 +1,42 @@
+# Account Management
+
+## Creating an Account
+Visit https://app.example.com/signup to create a new account. You will need a valid email address and a password that meets the following requirements: minimum 8 characters, at least one uppercase letter, one number, and one special character.
+
+After registration, a verification email is sent. Click the link to activate your account. The verification link expires after 48 hours.
+
+## Managing Team Members
+Admins can invite team members from Settings > Team > Invite Members. Each invitation is sent via email and expires after 7 days. Roles available: Admin, Editor, Viewer.
+
+Role permissions:
+- Admin: Full access including billing, user management, and settings.
+- Editor: Can create and edit content, manage tickets, and view reports.
+- Viewer: Read-only access to dashboards and reports.
+
+## Account Suspension
+Accounts may be suspended for:
+1. Payment failure (see Billing section)
+2. Terms of Service violations
+3. Prolonged inactivity (12+ months on the Free plan)
+
+To reactivate a suspended account, log in and follow the on-screen instructions, or contact support@example.com.
+
+## Deleting Your Account
+To delete your account permanently:
+1. Go to Settings > Account > Delete Account.
+2. Confirm by entering your password.
+3. All data is permanently deleted within 30 days.
+
+Note: Account deletion is irreversible. We recommend exporting your data before deletion.
+
+## Single Sign-On (SSO)
+Enterprise customers can configure SSO using SAML 2.0 or OpenID Connect. SSO setup requires:
+1. Identity Provider (IdP) metadata URL or XML file.
+2. Mapping of IdP attributes to platform user fields (email, name, role).
+3. Contact your account manager or email enterprise@example.com for setup assistance.
+
+## Profile Settings
+Users can update their profile information (name, email, avatar, timezone, language) from Settings > Profile. Email changes require re-verification. Password changes require the current password for confirmation.
+
+## Audit Logs
+Enterprise plans include full audit logs accessible from Settings > Security > Audit Logs. Logs capture: login events, permission changes, data exports, API key creation/revocation, and account setting modifications. Logs are retained for 1 year.

@@ -1,0 +1,44 @@
+# Billing Information
+
+## Plans and Pricing
+
+### Free Plan
+- Up to 3 users
+- 1 GB storage
+- Community support only
+- Limited to 100 API calls/day
+
+### Pro Plan — $29/user/month
+- Unlimited users
+- 50 GB storage
+- Email and chat support (business hours)
+- 10,000 API calls/day
+- Advanced analytics dashboard
+- Custom integrations
+
+### Enterprise Plan — Custom Pricing
+- Unlimited everything
+- Dedicated account manager
+- 24/7 priority support with 1-hour SLA
+- SSO / SAML integration
+- On-premise deployment option
+- Custom SLA and compliance (SOC 2, HIPAA)
+
+## Billing Cycle
+All paid plans are billed monthly or annually. Annual billing receives a 20% discount. Invoices are generated on the 1st of each month and payment is due within 15 days.
+
+## Refund Policy
+- Monthly plans: Full refund within the first 7 days of a new subscription. After 7 days, no refund is issued but you retain access until the end of the billing period.
+- Annual plans: Pro-rated refund within the first 30 days. After 30 days, no refund is available.
+- Refund requests should be submitted via Settings > Billing > Request Refund or by emailing billing@example.com.
+
+## Upgrading and Downgrading
+- Upgrades take effect immediately; you are charged a pro-rated amount for the remainder of the current cycle.
+- Downgrades take effect at the start of the next billing cycle.
+- Data exceeding the new plan's storage limit must be reduced before downgrading.
+
+## Payment Issues
+If a payment fails, we retry automatically after 3 and 7 days. If payment is still unsuccessful after 14 days, the account is suspended. Contact billing@example.com to resolve payment issues and reactivate your account.
+
+## Invoices and Receipts
+All invoices and payment receipts are available under Settings > Billing > Invoice History. Invoices can be downloaded in PDF format and include line-item details for each user seat and add-on.
